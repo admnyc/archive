@@ -1,0 +1,12 @@
+html body.lesson-flow-collapsed {padding-left:0!important}
+html body #lesson-panes #lesson-flow-pane#lesson-flow-pane,
+html body #compact-navigation-rail#compact-navigation-rail,
+html body #pane1-restore-button,
+html body #restore-lesson-flow {display:none!important}
+html body #lesson-panes#lesson-panes {
+ grid-template-columns:0 minmax(0,1fr)!important;column-gap:0!important;
+}
+html body:is(.tools-third-pane,.calculator-docked,.browser-third-pane,.writing-board-docked) #lesson-panes#lesson-panes {
+ grid-template-columns:0 minmax(0,1fr) var(--manual-pane3-width,var(--calculator-pane-default,var(--calculator-pane-width,280px)))!important;
+}
+html body #lesson-panes#lesson-panes > #materials-dialog {grid-column:2!important}
